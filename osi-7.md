@@ -97,4 +97,4 @@ TCP/UDP를 사용한다.
 -> 패킷 생성(Assembly/Sequencing/Deassembly/Error detection/Request repeat/Flow control) 및 전송
 
 https://shlee0882.tistory.com/110
-
+http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
