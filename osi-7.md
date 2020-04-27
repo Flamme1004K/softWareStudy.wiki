@@ -70,11 +70,22 @@ IP 계층과 TCP/IP 기반의 IP 프로토콜을 사용한다.
 
 ## Layer 4 통신 계층(Transfer Layer)
 
+- 단위(PDU) : 세그먼트(Segment)
+- 주요 프로토콜 : TCP, UDP
+- 주요 장비 : L4 Switch
+
 통신을 활성화 하기 위한 계층이다. TCP 포트를 열어서 응용프로그램을 전송 할 수 있게 한다.
 
 4계층에 데이터가 오면 모아서 5계층으로 던져준다.
 
 TCP/UDP를 사용한다.
+
+**여기서 TCP와 UDP란 데이터를 보내기 위한 프로토콜이다.**
+
+<img src="https://t1.daumcdn.net/cfile/tistory/990C0F3359FDD3F80C">
+
+출처 : https://mangkyu.tistory.com/15
+
 
 전송 계층(Transport layer)은 양 끝단(End to end)의 사용자들이 신뢰성있는 데이터를 주고 받을 수 있도록 해주며
 
@@ -98,3 +109,38 @@ TCP/UDP를 사용한다.
 
 https://shlee0882.tistory.com/110
 http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
+
+## Layer 5 세션 계층(Session Layer)
+
+- 단위(PDU) : 데이터(Data) 또는 메세지(Message)
+
+데이터가 통신하기 위한 논리적인 연결을 말한다.
+
+통신을 하기위한 대문이라고 보면 된다. 세션 계층은 4 계층과 무관하게 응용 프로그램 관점에서 봐야 한다.
+
+세션 설정, 유지, 종료, 전송 중단시 복구 들의 기능이 있다.
+
+동시 송수신 방식(duplex), 반이중 방식(half-duplex), 전이중 방식(Full Duplex)의 통신과 함께, 체크 포인팅과 유휴, 종료, 다시 시작 과정 등을 수행한다. TCP/IP 세션을 만들고 없애는 책임을 진다.
+
+통신하는 사용자들을 동기화하고 오류복구 명령등을 일괄적으로 다룬다. 통신을 하기 위한 세션을 확립/유지/중단
+
+## Layer 6 표현 계층(Presentation Layer)
+
+- 단위(PDU) : 데이터(Data)
+
+데이터 표현이 상이한 응용 프로세스의 독립성을 제공하고 암호화 한다.
+
+인코딩/디코딩 , 압축/해제, 암호화/복호화 등의 역활을 수행한다.
+
+## Layer 7 응용 계층(Application layer)
+
+- 단위(PDU) : 데이터(Data)
+- 주요 프로토콜 : TELNET, FTP, SMTP, HTTP등
+
+우리가 사용하는 브라우저나, 메일 프로그램은 프로토콜을 보다 쉽게 사용해주는 응용프로그램, 한마디로 모든 통신의 양 끝단은 HTTP와 같은 프로토콜이지 응용프로그램이 아니다.
+
+응용계층은 응용 서비스를 수행한다.
+
+
+
+
