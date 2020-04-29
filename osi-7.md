@@ -68,7 +68,7 @@ OSI 7계층의 풀네임은 **Open Systems Interconnection Reference Model 7 Lay
 
 IP 계층과 TCP/IP 기반의 IP 프로토콜을 사용한다. 
 
-## Layer 4 통신 계층(Transfer Layer)
+## Layer 4 통신 계층(Transport Layer)
 
 - 단위(PDU) : 세그먼트(Segment)
 - 주요 프로토콜 : TCP, UDP
