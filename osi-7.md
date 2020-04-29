@@ -11,12 +11,12 @@ OSI 7계층의 풀네임은 **Open Systems Interconnection Reference Model 7 Lay
 총 7개의 계층으로 되어있으며 아래와 같은 순서로 되어있다.
 
 * Layer 1 : 물리 계층(Physical layer)
-* Layer 2: 데이터링크 계층(Data link layer)
-* Layer 3: 네트워크 계층(Network layer)
-* Layer 4: 전송 계층(Transport layer)
-* Layer 5: 세션 계층(Session layer)
-* Layer 6: 표현 계층(Presentation layer)
-* Layer 7: 응용 계층(Application layer)
+* Layer 2 : 데이터링크 계층(Data link layer)
+* Layer 3 : 네트워크 계층(Network layer)
+* Layer 4 : 전송 계층(Transport layer)
+* Layer 5 : 세션 계층(Session layer)
+* Layer 6 : 표현 계층(Presentation layer)
+* Layer 7 : 응용 계층(Application layer)
 
 이렇게 OSI 7계층으로 나눈 이유는 통신이 일어나는 과정에 단계별로 파악할 수 있으며, 7단계 중 특정한 곳이 이상이 생길때 
 
