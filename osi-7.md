@@ -232,3 +232,19 @@ HTTP 1.1 : RFC 2068 => RFC 2616 => RFC 7230~7235  (1998년~)
 - 지속 연결 회선(킵얼라이브 커넥션)을 통한 재사용 가능
 
 - 요청 파이프라인을 이용한 병렬 커넥션 처리(실제 사용 거의 없음) 등
+
+## 이동호부장님 세미나 내용
+
+컴퓨터 네트워크 프로토콜을 하기위한 표준이 바로 OSI7모델이다. RM(Reference Model) 이라고 한다.
+
+산업계에서 실제로 안쓰이고 OSI7이라는 입문 참조 역활로 쓰인다.
+
+* Layer 1 : 물리 계층(Physical layer)
+* Layer 2 : 데이터링크 계층(Data link layer)
+* Layer 3 : 네트워크 계층(Network layer)
+* Layer 4 : 전송 계층(Transport layer)
+* Layer 5 : 세션 계층(Session layer)
+* Layer 6 : 표현 계층(Presentation layer)
+* Layer 7 : 응용 계층(Application layer)
+
+
