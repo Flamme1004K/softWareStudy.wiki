@@ -247,4 +247,13 @@ HTTP 1.1 : RFC 2068 => RFC 2616 => RFC 7230~7235  (1998년~)
 * Layer 6 : 표현 계층(Presentation layer)
 * Layer 7 : 응용 계층(Application layer)
 
+산업계에서는 TCP/IP를 사용한다
+
+1. Ethernet(physical layer + data link layer) L1,L2
+2. IP(Internet Protocol) L3 --> 택배사 택배와 택배 시킨 사람의 자료 차이
+3. TCP L4 --> load balancing
+4. Application L7 --> Http protocol에서 사용
+
+TCP/IP라는 개념을 한번 정리해보자
+
 
