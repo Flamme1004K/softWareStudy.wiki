@@ -242,7 +242,7 @@ HTTP 1.1 : RFC 2068 => RFC 2616 => RFC 7230~7235  (1998년~)
 * Layer 1 : 물리 계층(Physical layer)
 * Layer 2 : 데이터링크 계층(Data link layer)
 * Layer 3 : 네트워크 계층(Network layer)
-* Layer 4 : 전송 계층(Transport layer)
+* Layer 4 : 전송 계층(Transport layer) --> 이곳에서 port에 대한 개념이 생긴다.
 * Layer 5 : 세션 계층(Session layer)
 * Layer 6 : 표현 계층(Presentation layer)
 * Layer 7 : 응용 계층(Application layer)
