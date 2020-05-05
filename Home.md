@@ -12,3 +12,7 @@ GitHub RestAPI https://developer.github.com/v3/#pagination
  ## Spring
 
 @ResponseBody란 ? https://lee-mandu.tistory.com/242
+
+ ## Spring 개발 시 이것 만큼은 지켜줘보자?
+
+필드인젝션과 생성자인젝션 https://yaboong.github.io/spring/2019/08/29/why-field-injection-is-bad/ 
