@@ -8,3 +8,7 @@ OSI 7 계층 https://github.com/Flamme1004K/softWareStudy/wiki/osi-7
 멱등성이란? https://github.com/Flamme1004K/softWareStudy/wiki/idempotent
 
 GitHub RestAPI https://developer.github.com/v3/#pagination
+
+ ## Spring
+
+@ResponseBody란 ? https://lee-mandu.tistory.com/242
