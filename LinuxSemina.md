@@ -13,6 +13,17 @@ https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4
 
 CentOS는 리눅스의 배포판이고 무료이다.
 
+
+ ### 리눅스 파일 디렉토리
+
+https://sayo-le.tistory.com/7
+
+--> 심볼릭링크와 관련되어있다.
+
+--> mnt라는 개념또한 알아야한다. :  https://jhnyang.tistory.com/12
+
+--> df(disk free)명령어 
+
  ### YUM과 RPM의 차이?
 
 https://blog.naver.com/kkson50/220018412548
