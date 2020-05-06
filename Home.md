@@ -2,6 +2,7 @@ OSI 7 계층 https://github.com/Flamme1004K/softWareStudy/wiki/osi-7
 
 로드밸런싱 L4, L7 정리 https://github.com/Flamme1004K/softWareStudy/wiki/load-balancing-L4-L7
 
+리눅스 세미나 https://github.com/Flamme1004K/softWareStudy/wiki/LinuxSemina
 
  ## REST-API
 
