@@ -135,7 +135,7 @@ http://itwiki.kr/w/OSI_7%EA%B3%84%EC%B8%B5
 ## Layer 7 응용 계층(Application layer)
 
 - 단위(PDU) : 데이터(Data)
-- 주요 프로토콜 : TELNET, FTP, SMTP, HTTP등
+- 주요 프로토콜 : TELNET, FTP, SMTP, HTTP, SSH 등
 
 우리가 사용하는 브라우저나, 메일 프로그램은 프로토콜을 보다 쉽게 사용해주는 응용프로그램, 한마디로 모든 통신의 양 끝단은 HTTP와 같은 프로토콜이지 응용프로그램이 아니다.
 
