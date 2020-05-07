@@ -4,6 +4,8 @@ OSI 7 계층 https://github.com/Flamme1004K/softWareStudy/wiki/osi-7
 
 리눅스 세미나 https://github.com/Flamme1004K/softWareStudy/wiki/LinuxSemina
 
+DNS 세미나 https://github.com/Flamme1004K/softWareStudy/wiki/DNS
+
  ## REST-API
 
 멱등성이란? https://github.com/Flamme1004K/softWareStudy/wiki/idempotent
